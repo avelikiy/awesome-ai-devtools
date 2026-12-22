@@ -384,6 +384,7 @@ Tools for monitoring token usage and API costs across AI providers:
 - [claude-lens](https://github.com/Astro-Han/claude-lens) — Lightweight Bash + jq statusline for Claude Code with rate limit pace tracking. Compares burn rate to time remaining in 5h/7d windows, showing whether usage is ahead or behind sustainable pace. Single file, zero dependencies beyond jq.
 - [ai-coding-tools-pricing](https://github.com/lunacompsia-oss/ai-coding-tools-pricing) — Open JSON dataset of pricing for 8 AI coding tools (Copilot, Cursor, Claude Code, Windsurf, etc.). 30+ tiers, TypeScript types, JSON Schema. CC-BY-4.0. Updated monthly.
 - [CodeCosts](https://codecosts.pages.dev) — Interactive cost calculator and comparison tool for AI coding tools. Uses the ai-coding-tools-pricing dataset to help developers pick the right plan.
+- [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) — Local, zero-dependency Rust CLI that compresses LLM prompts and context, estimates tokens, dedupes logs, compacts JSON, summarizes long chats, and tracks usage budgets so Claude limits last longer. MIT; install with `cargo install claude-limit-saver`; no network or API key needed.
 
 ---
 
